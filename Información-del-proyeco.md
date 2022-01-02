@@ -1,6 +1,6 @@
 # decide-stats-visualizer
 
-* grupo X (1, 2 o 3 según corresponda)
+* grupo 3
 * Curso escolar: 2021/2022
 * Curso: Evolución y gestión de la configuración
 
