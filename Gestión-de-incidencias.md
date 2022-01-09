@@ -1,6 +1,6 @@
 El procedimiento de gestion de incidencias permite recoger informacion sobre una peticion de nueva funcionalidad,para resolver un fallo o cualquier tarea.
 
-Para crear una incidencia:
+## Para crear una incidencia:
 * Pinchar en la pestaña "issue", al lado de "Code"
 * Seleccionamos "New Issue"
 * Indicamos un título y una descripción de la inciencia
