@@ -17,11 +17,11 @@
       <td>
       <a href="https://github.com/fermadrod">Madroñal Rodriguez, Fernando</a>
       </td>
-      <td>40</td>
-      <td>20</td>
+      <td>43</td>
+      <td>8</td>
       <td>216</td>
       <td>5</td>
-      <td>8</td>
+      <td>3</td>
       <td>Implementacion Paginacion</td>
     </tr>
     <tr>
