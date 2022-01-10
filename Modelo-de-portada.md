@@ -7,11 +7,11 @@
 ## Miembros del equipo 
 | Miembro 	| Implicación 	|
 |--------	|-------------	|
-| Carrasco, Carolina	| 10          	|
-| Ciezar, Eduardo 	| 10           	|
-| Madroñal, Fernando	| 10          	|
-| Outeiriño, Manuel   	| 10          	|
-| Pedraz,María Isabel	| 10          	|
+| Carrasco Díaz, Carolina	| 10          	|
+| Ciezar Lanza, Eduardo 	| 10           	|
+| Madroñal Rodríguez, Fernando	| 10          	|
+| Outeiriño Barneto, Manuel   	| 10          	|
+| Pedraz Rodríguez,María Isabel	| 10          	|
 
 ## Enlaces de interés:
 * Repositorio de código: https://github.com/manoutbar/decide-stats-visualizer
