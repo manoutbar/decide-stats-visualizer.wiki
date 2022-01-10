@@ -5,8 +5,7 @@
 * Curso: Evolución y gestión de la configuración
 
 # Miembros del grupo 
-| Miembro 	| Implicación 	|
-|--------	|-------------	|
+
 * Carrasco, Carolina	
 * Ciezar, Eduardo 
 * Madroñal, Fernando
