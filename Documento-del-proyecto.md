@@ -17,12 +17,12 @@
       <td>
       <a href="https://github.com/manoutbar">Outeiriño Barneto, Manuel</a>
       </td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>TODO</td>
+      <td>76</td>
+      <td>42</td>
+      <td>13.633</td>
+      <td>12</td>
+      <td>13</td>
+      <td>Despliegue, Entorno y REACT</td>
     </tr>
     <tr>
       <td>
