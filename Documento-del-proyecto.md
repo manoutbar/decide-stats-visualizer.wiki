@@ -37,6 +37,17 @@
     </tr>
     <tr>
       <td>
+      <a href="https://github.com/educielan">Ciezar Lanza, Eduardo</a>
+      </td>
+      <td>38</td>
+      <td>2</td>
+      <td>322</td>
+      <td>3</td>
+      <td>3</td>
+      <td>Vista detalle: mapeo, detalles, gráfico</td>
+    </tr>
+    <tr>
+      <td>
       <a href="https://github.com/marpedrod3"> Pedráz Rodríguez, Maria Isabel</a>
       </td>
       <td>36</td>
@@ -46,50 +57,8 @@
       <td>4</td>
       <td>Vista detalle: gráfico</td>
     </tr>
-    <tr>
-      <td>
-      <a href="https://github.com/pedmuncif">Muñoz Cifuentes, Pedro Jesús</a>
-      </td>
-      <td>53</td>
-      <td>13</td>
-      <td>240</td>
-      <td>5</td>
-      <td>7</td>
-      <td>URL Personalizada</td>
-    </tr>
-    <tr>
-      <td>
-      <a href="https://github.com/pabquide">Quindos de la Riva, Pablo</a>
-      </td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-      <td>--</td>
-    </tr>
-    <tr>
-      <td>
-      <a href="https://github.com/josregmej">Regadera Mejías, José Francisco</a>
-      </td>
-      <td>53</td>
-      <td>22</td>
-      <td>550</td>
-      <td>5</td>
-      <td>7</td>
-      <td>Categorizar las votaciones</td>
-    </tr>
-    <tr>
-      <td>
-      <a href="https://github.com/josrojrom1">Rojas Romero, José Joaquín</a>
-      </td>
-      <td>49</td>
-      <td>19</td>
-      <td>321</td>
-      <td>7</td>
-      <td>5</td>
-      <td>Tally</td>
-    </tr>
+
+
 </table>
 
 
