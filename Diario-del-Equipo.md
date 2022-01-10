@@ -45,6 +45,15 @@
 * Asistentes: Carolina Carrasco Díaz, Eduardo Ciezar Lanza, Maria Isabel Pedraz Rodríguez, Manuel Outeiriño Barneto, Fernando Madroñal Rodríguez.
 * Acuerdos tomados:  Se acordó el uso de APIS, además de la paginación, el filtro por fecha y el censo de votación.
 
-## ACTA 2021-12-04
+## ACTA 2022-01-03
 * Asistentes: Los dos grupos al completo menos Pablo Quindós (torreon-1).
 * Acuerdos tomados:  Situación del proyecto y de la integración de los dos grupos.
+
+
+## ACTA 2022-01-03
+* Asistentes: Carolina Carrasco Díaz, Eduardo Ciezar Lanza, Maria Isabel Pedraz Rodríguez, Manuel Outeiriño Barneto, Fernando Madroñal Rodríguez.
+* Acuerdos tomados:  Creación de la wiki y la gestión de incidencias.
+
+## ACTA 2022-01-03
+* Asistentes: Carolina Carrasco Díaz, Eduardo Ciezar Lanza, Maria Isabel Pedraz Rodríguez, Manuel Outeiriño Barneto, Fernando Madroñal Rodríguez.
+* Acuerdos tomados: Finalización del proyecto, tareas pendientes y preparación del entregable.
