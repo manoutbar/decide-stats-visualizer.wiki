@@ -29,11 +29,11 @@
       <a href="https://github.com/carcardia">Carrasco Díaz, Carolina</a>
       </td>
       <td>36</td>
-      <td>46</td>
+      <td>8</td>
       <td>318</td>
       <td>3</td>
       <td>4</td>
-      <td>Gráficos</td>
+      <td>Vista detalle: gráfico</td>
     </tr>
     <tr>
       <td>
