@@ -21,7 +21,7 @@
       <td>8</td>
       <td>279</td>
       <td>5</td>
-      <td>8</td>
+      <td>3</td>
       <td>Implementación Paginación</td>
     </tr>
     <tr>
