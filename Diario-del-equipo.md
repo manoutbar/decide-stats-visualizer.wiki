@@ -6,11 +6,11 @@
 
 # Miembros del grupo 
 
-* Carrasco, Carolina	
-* Ciezar, Eduardo 
-* Madroñal, Fernando
-* Outeiriño, Manuel
-* Pedraz,María Isabel
+* [Carrasco, Carolina](https://github.com/carcardia)
+* [Ciezar, Eduardo](https://github.com/educielan)
+* [Madroñal, Fernando](https://github.com/fermadrod)
+* [Outeiriño, Manuel](https://github.com/manoutbar)
+* [Pedraz,María Isabel](https://github.com/marpedrod3)
 
 # Resumen de total de reuniones empleadas en el equipo
 * Total de reuniones:
