@@ -1,4 +1,4 @@
-# decide-stats-visualizer
+# decide-part-torreon2
 
 * grupo 3
 * Curso escolar: 2021/2022
