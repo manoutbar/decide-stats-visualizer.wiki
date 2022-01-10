@@ -118,13 +118,17 @@ La compilación del proyecto la realizamos a través de la librería react-scrip
 Los tests a través de la librería react-scripts (test) npm test: esta librería nos permite incluir directamente todos los tests al script principal añadiendo un directorio __test__ en cualquier ubicación. En nuestro caso hemos establecido directorios de test a nivel de cada componente individual, servicio, modelo y repositorio
 Estos tests se centran en tests unitarios y hacen uso de la librería Jest apoyándose en un complemento @testing-library-react para poder testear los componentes en lenguaje JSX (lenguage propio de react)
 El entorno de desarrollo lo levantamos a través de Docker. Este script hace uso de nuevo de la librería react-scripts para levantar un servidor de desarrollo haciendo uso de Webpack (ver webpack-dev-server)
- 
+
 
 Respecto a la ejecución del script del testing se ejecutará el siguiente comando desde el módulo decide-stats-visualizer: docker exec -it decide-stats-visualizer /bin/sh
 Una vez dentro se aplica el comando: npm test
 Así se ejecutarán los test previamente realizados.
 
+Para llevar a cabo la compilación del proyecto, nos tendremos que conectar de nuevo a la máquina de docker a través de:
+docker exec -it decide-stats-visualizer /bin/sh
 
+Una vez conectados ejecutamos el comando: npm run build
+Los minificados estarán disponibles en el directorio "build".
 
 ## Visión global del proceso de desarrollo.
 Para gestionar la organización del trabajo, elegimos un Project Manager entre los
