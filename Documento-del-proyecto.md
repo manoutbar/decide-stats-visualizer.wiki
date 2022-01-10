@@ -90,6 +90,39 @@ Por último a comentar, se ha utilizado como tecnología principal React una lib
 
 
 ## Descripción del sistema.
+El sistema ha sido desarrollado haciendo uso de la tecnología React. 
+ Hemos optado por esta tecnología por simplicidad: nuestro proyecto se basa en html css y javascript y puestos a aprender un lenguaje optamos por una tecnología que simplifica (react vs django)
+ 
+El lenguaje JSX es una extensión de JavaScript, para ser utilizado con la librería React. Permite describir cómo debe ser la interfaz de usuario.
+ 
+La arquitectura del proyecto está orientada a componentes y hemos dividido la complejidad del proyecto en distintas partes:
+ 
+Un directorio componentes: todos los componentes de la aplicación (listado y resumen)
+Los componentes implementados son los siguientes:
+BarChart: permite crear un gráfico de barras
+DateRangePicker: Permite elegir un rango de fechas.
+DoughnutChart: Contiene lo necesario para crear un gráfico en forma de donut (similar al de tarta)
+NavBar: configura la barra de navegación
+TimelineChart: Contiene lo necesario para crear un gráfico temporal
+ 
+ 
+Un directorio de páginas: layouts de landing principales accesibles mediante URL:
+ Se ha creado VotingDetailPage. Contiene el index.js y el style.module.scss, que permite gestionar los detalles de la página que describe cada una de las votaciones.
+Se ha creado también VotingListPage. Contiene el index.js y style.module.scss, que permite gestionar los detalles de la página que describe el listado de votaciones.
+Un directorio de enrutamiento donde se definen las rutas de la aplicación y su componente de visualización directa. Se ha utilizado React Router DOM, lo que permite implementar un routing dinámico en una página web.
+Un directorio de dominio: hemos agrupado todo el negocio de la aplicación dentro de un directorio que se divide en modelo y servicio. 
+En el directorio “domain” se han establecido “modelos” y “servicios”. Dentro de cada uno están los diferentes modelos y servicios utilizados a la hora de desarrollar el proyecto.
+Un directorio de infraestructura donde incluímos clases de utilidad y lógica común para toda la aplicación
+El punto de entrada de la aplicación será el componente App.jsx
+La compilación del proyecto la realizamos a través de la librería react-scripts (build) npm run build
+Los tests a través de la librería react-scripts (test) npm test: esta librería nos permite incluir directamente todos los tests al script principal añadiendo un directorio __test__ en cualquier ubicación. En nuestro caso hemos establecido directorios de test a nivel de cada componente individual, servicio, modelo y repositorio
+Estos tests se centran en tests unitarios y hacen uso de la librería Jest apoyándose en un complemento @testing-library-react para poder testear los componentes en lenguaje JSX (lenguage propio de react)
+El entorno de desarrollo lo levantamos a través de Docker. Este script hace uso de nuevo de la librería react-scripts para levantar un servidor de desarrollo haciendo uso de Webpack (ver webpack-dev-server)
+ 
+
+Respecto a la ejecución del script del testing se ejecutará el siguiente comando desde el módulo decide-stats-visualizer: docker exec -it decide-stats-visualizer /bin/sh
+Una vez dentro se aplica el comando: npm test
+
 
 
 ## Visión global del proceso de desarrollo.
