@@ -22,7 +22,7 @@
       <td>279</td>
       <td>5</td>
       <td>8</td>
-      <td>Pregunta Si/No</td>
+      <td>Implementacion Paginacion</td>
     </tr>
     <tr>
       <td>
