@@ -19,14 +19,25 @@
       </td>
       <td>43</td>
       <td>8</td>
-      <td>216</td>
+      <td>279</td>
       <td>5</td>
       <td>3</td>
-      <td>Implementacion Paginacion</td>
+      <td>Paginación</td>
     </tr>
     <tr>
       <td>
       <a href="https://github.com/carcardia">Carrasco Díaz, Carolina</a>
+      </td>
+      <td>36</td>
+      <td>8</td>
+      <td>318</td>
+      <td>3</td>
+      <td>4</td>
+      <td>Vista detalle: gráfico</td>
+    </tr>
+    <tr>
+      <td>
+      <a href="https://github.com/marpedrod3"> Pedráz Rodríguez, Maria Isabel</a>
       </td>
       <td>36</td>
       <td>8</td>
