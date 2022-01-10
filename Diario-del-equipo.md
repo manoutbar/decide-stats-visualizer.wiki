@@ -13,11 +13,11 @@
 * [Pedraz Rodríguez,María Isabel](https://github.com/marpedrod3)
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones:
-* Total de reuniones presenciales:
-* Total de reuniones virtuales:
-* Total de tiempo empleado en reuniones presenciales:
-* Total de tiempo empleado en reuniones virtuales:
+* Total de reuniones: 9
+* Total de reuniones presenciales: 3
+* Total de reuniones virtuales: 5
+* Total de tiempo empleado en reuniones presenciales: 3 horas
+* Total de tiempo empleado en reuniones virtuales: 6 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
