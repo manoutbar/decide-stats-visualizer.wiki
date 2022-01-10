@@ -122,6 +122,7 @@ El entorno de desarrollo lo levantamos a través de Docker. Este script hace uso
 
 Respecto a la ejecución del script del testing se ejecutará el siguiente comando desde el módulo decide-stats-visualizer: docker exec -it decide-stats-visualizer /bin/sh
 Una vez dentro se aplica el comando: npm test
+Así se ejecutarán los test previamente realizados.
 
 
 
