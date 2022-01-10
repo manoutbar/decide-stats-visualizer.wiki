@@ -19,7 +19,7 @@
       </td>
       <td>40</td>
       <td>20</td>
-      <td>279</td>
+      <td>216</td>
       <td>5</td>
       <td>8</td>
       <td>Implementacion Paginacion</td>
