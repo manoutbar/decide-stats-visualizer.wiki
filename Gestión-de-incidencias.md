@@ -11,10 +11,10 @@ Para asignar una incidencia, es necesario seleccionar "assignee". También se pu
 
 ## Para etiquetar una incidencia
 Existen las siguientes categorías:
-*bug: La incidencia describe un fallo de programación en el software.
-*duplicate: Ya existe otra incidencia que describe los mismo que esta.
-*enhancement: Una solicitud de mejora en el software.
-*good first issue: Esta incidencia es idonea para un desarrollador del equipo junior, o con menor experiencia en el software.
-*help wanted: Esta incidencia describe una petición de ayuda.
-*invalid: Esta incidencia es incorrecta, refleja una petición que no tiene sentido.
-*question: Esta incidencia describe una pregunta a responder para el equipo de desarrollo.
+* bug: La incidencia describe un fallo de programación en el software.
+* duplicate: Ya existe otra incidencia que describe los mismo que esta.
+* enhancement: Una solicitud de mejora en el software.
+* good first issue: Esta incidencia es idonea para un desarrollador del equipo junior, o con menor experiencia en el software.
+* help wanted: Esta incidencia describe una petición de ayuda.
+* invalid: Esta incidencia es incorrecta, refleja una petición que no tiene sentido.
+* question: Esta incidencia describe una pregunta a responder para el equipo de desarrollo.
