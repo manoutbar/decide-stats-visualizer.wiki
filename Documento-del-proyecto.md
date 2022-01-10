@@ -15,14 +15,14 @@
   <tbody>
     <tr>
       <td>
-      <a href="https://github.com/fermadrod">Madroñal Rodriguez, Fernando</a>
+      <a href="https://github.com/manoutbar">Outeiriño Barneto, Manuel</a>
       </td>
-      <td>43</td>
-      <td>8</td>
-      <td>216</td>
-      <td>5</td>
-      <td>3</td>
-      <td>Paginación</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>TODO</td>
     </tr>
     <tr>
       <td>
@@ -48,6 +48,17 @@
     </tr>
     <tr>
       <td>
+      <a href="https://github.com/fermadrod">Madroñal Rodriguez, Fernando</a>
+      </td>
+      <td>43</td>
+      <td>8</td>
+      <td>216</td>
+      <td>5</td>
+      <td>3</td>
+      <td>Paginación</td>
+    </tr>
+    <tr>
+      <td>
       <a href="https://github.com/marpedrod3"> Pedráz Rodríguez, Maria Isabel</a>
       </td>
       <td>36</td>
@@ -57,8 +68,6 @@
       <td>4</td>
       <td>Vista detalle: gráfico</td>
     </tr>
-
-
 </table>
 
 
