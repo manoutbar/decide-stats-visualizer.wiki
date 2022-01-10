@@ -18,11 +18,22 @@
       <a href="https://github.com/fermadrod">Madroñal Rodriguez, Fernando</a>
       </td>
       <td>40</td>
-      <td>8</td>
-      <td>216</td>
+      <td>20</td>
+      <td>279</td>
       <td>5</td>
+      <td>8</td>
+      <td>Pregunta Si/No</td>
+    </tr>
+    <tr>
+      <td>
+      <a href="https://github.com/carcardia">Carrasco Díaz, Carolina</a>
+      </td>
+      <td>36</td>
+      <td>46</td>
+      <td>318</td>
       <td>3</td>
-      <td>Implementación Paginación</td>
+      <td>4</td>
+      <td>Gráficos</td>
     </tr>
     <tr>
       <td>
