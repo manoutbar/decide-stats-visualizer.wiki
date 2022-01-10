@@ -54,6 +54,7 @@
 * Asistentes: Carolina Carrasco Díaz, Eduardo Ciezar Lanza, Maria Isabel Pedraz Rodríguez, Manuel Outeiriño Barneto, Fernando Madroñal Rodríguez.
 * Acuerdos tomados:  Creación de la wiki y la gestión de incidencias.
 
-## ACTA 2022-01-03
+
+## ACTA 2022-01-07
 * Asistentes: Carolina Carrasco Díaz, Eduardo Ciezar Lanza, Maria Isabel Pedraz Rodríguez, Manuel Outeiriño Barneto, Fernando Madroñal Rodríguez.
 * Acuerdos tomados: Finalización del proyecto, tareas pendientes y preparación del entregable.
